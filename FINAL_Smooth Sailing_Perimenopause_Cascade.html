@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smooth Sailing Perimenopause: Complete Visual Cascade</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif;
+      background: #f8f7f3;
+      color: #3d3d3a;
+      padding: 40px 20px;
+    }
+
+    .master-goal {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    .goal-box {
+      display: inline-block;
+      background: #faeeda;
+      border: 3px solid #ba7517;
+      border-radius: 8px;
+      padding: 20px 50px;
+    }
+    .goal-box h1 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #654321;
+    }
+
+    .cascade-wrapper {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      background: white;
+      border-radius: 12px;
+    }
+
+    .capacity-column {
+      background: #f8f7f3;
+      border: 2px solid #ba7517;
+      border-radius: 8px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .cap-header {
+      padding-bottom: 12px;
+      border-bottom: 2px solid #ba7517;
+      margin-bottom: 8px;
+    }
+    .cap-number {
+      font-size: 10px;
+      text-transform: uppercase;
+      color: #999;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .cap-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #1a1a18;
+      line-height: 1.3;
+    }
+    .cap-lived {
+      font-size: 11px;
+      font-style: italic;
+      color: #666;
+      line-height: 1.4;
+      margin-top: 6px;
+    }
+
+    .section-label {
+      font-size: 9px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #ba7517;
+      margin-top: 10px;
+      margin-bottom: 6px;
+    }
+
+    .item-box {
+      background: white;
+      border-left: 3px solid #ba7517;
+      padding: 8px 10px;
+      font-size: 10px;
+      line-height: 1.4;
+      border-radius: 3px;
+    }
+
+    .intervention-box {
+      background: white;
+      border: 1px solid #e0d8cc;
+      border-left: 3px solid #ba7517;
+      border-radius: 3px;
+      padding: 8px;
+      font-size: 9px;
+      line-height: 1.3;
+    }
+    .int-name {
+      font-weight: 600;
+      color: #1a1a18;
+      margin-bottom: 3px;
+    }
+    .int-spec {
+      color: #555;
+      margin-bottom: 2px;
+    }
+    .int-why {
+      color: #666;
+      font-style: italic;
+      margin-bottom: 3px;
+    }
+    .int-biomarkers {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2px;
+      font-size: 8px;
+    }
+    .biomarker-tag {
+      background: #e8e7df;
+      padding: 1px 4px;
+      border-radius: 2px;
+      color: #666;
+      white-space: nowrap;
+    }
+
+    .progress-section {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid #e0d8cc;
+    }
+    .progress-label {
+      font-size: 8px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #ba7517;
+      margin-bottom: 4px;
+    }
+    .progress-item {
+      font-size: 9px;
+      color: #555;
+      line-height: 1.3;
+      margin-bottom: 2px;
+      padding-left: 10px;
+      position: relative;
+    }
+    .progress-item:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #0f6e56;
+      font-weight: 600;
+      font-size: 8px;
+    }
+
+    @media (max-width: 1400px) {
+      .cascade-wrapper {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      }
+    }
+    @media print {
+      body {
+        padding: 0;
+      }
+      .cascade-wrapper {
+        gap: 10px;
+        padding: 10px;
+      }
+      .capacity-column {
+        padding: 12px;
+        gap: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="master-goal">
+  <div class="goal-box">
+    <h1>Smooth Sailing Perimenopause</h1>
+  </div>
+</div>
+
+<div class="cascade-wrapper" id="cascadeGrid"></div>
+
+<script>
+const capacities = [
+  {
+    id: 1,
+    name: "Thermoregulatory Confidence",
+    lived: "Body temperature you can navigate. Knowing when heat flushes might hit. Not being blindsided.",
+    mechanisms: ["Maintaining thermoneutral zone stability", "Resisting vasomotor episodes through estrogen-aware autonomic regulation", "Regulating estrogen-dependent vascular tone"],
+    baselines: ["Vasomotor symptom tracking: hot flash frequency, severity, triggers", "FSH level, Estradiol variability", "HRV, Resting heart rate", "hs-CRP", "Temperature sensitivity"],
+    interventions: [
+      { name: "Circadian Anchoring", spec: "Consistent sleep-wake times, morning light (30 min, 500+ lux), cool/dark (60–67°F)", why: "Reduces autonomic dysregulation; stabilizes HPA", biomarkers: ["↓ Hot flash frequency", "↓ Night sweats", "↑ HRV", "↓ Cortisol evening"] },
+      { name: "Stress Management & Parasympathetic Activation", spec: "Daily breathwork (box breathing), meditation, yoga; 10–20 min/day", why: "Activates vagus nerve; reduces cortisol surges triggering vasomotor episodes", biomarkers: ["↑ HRV", "↓ Resting cortisol", "↓ Hot flash severity", "↑ Parasympathetic tone"] },
+      { name: "Micronutrient Support", spec: "Mg glycinate 200–400 mg/day, Vit E 400 IU/day, B6 50 mg/day", why: "Stabilizes nervous system; reduces sympathetic activation", biomarkers: ["↓ Hot flash frequency", "↑ Thermal comfort", "↑ Magnesium status"] }
+    ],
+    progressFunctional: ["Hot flushes predictable/manageable", "Night sweats reduced/resolved", "Can work/socialize without heat management", "Knows triggers", "Feels confident navigating situations"],
+    progressInformed: ["Hot flash frequency ↓ ≥50%", "Night sweats <2/week", "HRV increasing", "RHR stable/↓", "hs-CRP stable/↓", "Cortisol slope normalized", "Evening cortisol <5 ng/mL"]
+  },
+  {
+    id: 2,
+    name: "Good Sleep, Uncompromised",
+    lived: "Sleep that actually refreshes. Not waking drenched or fragmented. Falling asleep without struggle.",
+    mechanisms: ["Protecting sleep architecture (deep sleep, REM continuity)", "Supporting HPA axis stability", "Reducing sleep interruptions (night sweats, insomnia, cortisol spikes)"],
+    baselines: ["Sleep efficiency % (target >85%)", "Sleep latency (minutes to fall asleep)", "# awakenings, time awake after onset", "Deep sleep %, REM duration", "Night sweat episodes", "Cortisol rhythm (AM-PM slope)", "Evening cortisol <5 ng/mL", "HRV during sleep"],
+    interventions: [
+      { name: "Circadian Anchoring", spec: "Consistent sleep-wake time (±30 min), morning light (30 min), cool/dark (60–67°F), 30–60 min screen-free wind-down", why: "Stabilizes circadian rhythm; triggers melatonin; cool temp supports sleep onset", biomarkers: ["↑ Sleep efficiency", "↓ Sleep latency", "↑ Deep sleep %", "↑ REM duration", "↓ Evening cortisol"] },
+      { name: "Sleep Hygiene & Evening Optimization", spec: "No caffeine after 12pm, no alcohol 3+ hrs before bed, no screens 1 hr before, light dinner 3 hrs before, cool bedroom", why: "Blocks adenosine blockers; prevents REM fragmentation; suppresses melatonin suppressors", biomarkers: ["↑ Sleep continuity", "↓ # awakenings", "↓ Night sweats", "↑ REM duration"] },
+      { name: "Micronutrient Support for Sleep", spec: "Mg glycinate 200–400 mg before bed, B6 50 mg/day, Vit D 2000–4000 IU/day", why: "Enhances GABA; cofactor for melatonin synthesis; regulates sleep-wake cycle", biomarkers: ["↑ Sleep efficiency", "↑ Deep sleep %", "↓ Sleep latency", "↑ Vitamin D status"] }
+    ],
+    progressFunctional: ["Wakes refreshed/alert", "Falls asleep within 15–20 min", "Night sweats absent/minimal", "Wakes rested after 7–9 hours", "Can sustain focus next day"],
+    progressInformed: ["Sleep efficiency >85%", "Sleep latency <20 min", "# awakenings ≤1", "Deep sleep % stable/↑", "REM stable/↑", "Cortisol slope normalized", "Evening cortisol <5 ng/mL", "HRV during sleep ↑"]
+  },
+  {
+    id: 3,
+    name: "Better Stress Recovery",
+    lived: "Recovering within 20–60 min. Stress doesn't 'stick'. Can calm down and refocus. Emotional baseline steadier despite chaos.",
+    mechanisms: ["Supporting HPA axis stability", "Maintaining parasympathetic tone", "Regulating cortisol rhythm and stress response amplitude"],
+    baselines: ["Fasting cortisol (10–20 ng/mL)", "24-hr urinary cortisol", "AM/PM cortisol, AM-PM slope (>50% drop)", "Evening cortisol <5 ng/mL", "Cortisol stress response & recovery time", "HRV, Resting HR, HR recovery after exercise", "Time to feel calm, emotional reactivity"],
+    interventions: [
+      { name: "Stress Management & Parasympathetic Activation", spec: "Box breathing (4-4-4-4), meditation, yoga, tai chi; 10–20 min/day; slow exhales (5–10 for vagal activation)", why: "Activates vagus nerve; improves HPA sensitivity (responds appropriately, recovers fast)", biomarkers: ["↑ HRV", "↓ Resting cortisol", "↓ Cortisol recovery time", "↓ RHR", "↑ Parasympathetic tone"] },
+      { name: "Circadian Anchoring & Sleep Quality", spec: "7–9 hrs consistent sleep, ±30 min timing, morning light, cool/dark bedroom", why: "Allows HPA axis reset; anchors cortisol rhythm; poor sleep keeps cortisol elevated", biomarkers: ["↓ Baseline cortisol", "↑ Cortisol slope", "↓ Evening cortisol", "↑ HRV", "↓ Cortisol recovery time"] },
+      { name: "Zone 2 Aerobic Activity", spec: "150 min/week at 50–65% VO2 max (conversational pace); walking, cycling, swimming; 30 min 5x/week", why: "Reduces baseline cortisol; improves parasympathetic tone; HPA becomes more sensitive", biomarkers: ["↓ Resting cortisol", "↑ HRV", "↓ RHR", "↑ HR recovery", "↓ Cortisol recovery time"] }
+    ],
+    progressFunctional: ["Recovers from stressor within 20–60 min", "Stress doesn't 'stick' (bounces off)", "Can activate relaxation effectively", "Fewer reactive outbursts", "Emotional baseline steadier"],
+    progressInformed: ["Resting cortisol stable/↓", "Cortisol slope normalized (AM >> PM)", "Evening cortisol <5 ng/mL", "Cortisol recovery time shortening", "HRV increasing", "Resting HR decreasing", "HR recovery after exercise ↑"]
+  },
+  {
+    id: 4,
+    name: "Mood Steadiness",
+    lived: "Mood that feels like yours. Not reactive or volatile. Irritability controlled. Anxiety manageable. Can recognize yourself emotionally.",
+    mechanisms: ["Supporting serotonin/dopamine synthesis", "Regulating HPA-axis-driven mood", "Supporting emotional resilience through hormonal flux"],
+    baselines: ["PHQ-9 (≤4 = minimal depression)", "GAD-7 (≤4 = minimal anxiety)", "Cortisol slope", "DHEA-S", "Estradiol variability", "hs-CRP", "Folate, B12, B6, Magnesium, Iron/ferritin", "TSH, Anti-TPO", "Irritability frequency, anxiety level"],
+    interventions: [
+      { name: "Sleep Quality & Circadian Stability", spec: "7–9 hrs consistent sleep, ±30 min timing, morning light, cool/dark bedroom", why: "Sleep regulates serotonin/dopamine synthesis; deprivation triggers mood symptoms; consistent sleep anchors stability", biomarkers: ["↓ PHQ-9", "↓ GAD-7", "↑ Cortisol slope", "↑ Serotonin/dopamine (inferred)"] },
+      { name: "Stress Management & HPA Stabilization", spec: "10–20 min/day breathwork, meditation, yoga; slow exhales", why: "Reduces cortisol dysregulation amplifying mood symptoms; activates vagal tone; mood is cortisol-sensitive", biomarkers: ["↓ Cortisol level", "↑ Cortisol slope", "↓ PHQ-9", "↓ GAD-7", "↑ HRV"] },
+      { name: "Micronutrient Support for Neurotransmitter Synthesis", spec: "Folate (methylfolate 400–800 mcg), B12 (methylcobalamin 1000 mcg or weekly injection), B6 (25–50 mg), Mg glycinate (200–400 mg)", why: "Direct cofactors for serotonin/dopamine synthesis; B12 deficiency causes depression; Mg deficiency linked to anxiety", biomarkers: ["↓ PHQ-9", "↓ GAD-7", "↑ B12/Folate/Magnesium", "↑ Mood stability", "↓ Irritability/anxiety"] }
+    ],
+    progressFunctional: ["Mood stable, fewer irritable episodes", "Anxiety manageable/absent", "Can recognize yourself emotionally", "Motivation/drive returns", "Reacts calmly to daily stressors"],
+    progressInformed: ["PHQ-9 ≤4", "GAD-7 ≤4", "Cortisol slope normalized", "hs-CRP stable/↓", "B12/Folate/B6/Mg adequate", "Anti-TPO stable/↓", "Cortisol AM ↓"]
+  },
+  {
+    id: 5,
+    name: "Consistent Cognitive Clarity and Mental Sharpness",
+    lived: "Mind that feels reliable. Word-finding works. Can focus in meetings. Brain fog cleared. Can do complex tasks. Processing speed maintained.",
+    mechanisms: ["Maintaining cerebral glucose metabolism", "Protecting mitochondrial function in brain", "Supporting white-matter integrity", "Maintaining neurotransmitter synthesis"],
+    baselines: ["MoCA, Processing speed test, Memory test (delayed recall)", "TSH (0.5–2.5), Anti-TPO, FT4, FT3", "Cortisol slope, hs-CRP", "VO2 max, ApoB, LDL-p, HDL, Triglycerides", "B12, Folate, Magnesium, Vitamin D, CoQ10", "Fasting glucose, HbA1c"],
+    interventions: [
+      { name: "Sleep Quality & Memory Consolidation", spec: "7–9 hrs consistent sleep, ±30 min timing, morning light, cool/dark bedroom; prioritize sleep before demanding cognitive days", why: "Memory consolidation occurs in sleep; deprivation impairs attention/processing speed; consistent sleep optimizes cognition", biomarkers: ["↑ MoCA", "↑ Processing speed", "↑ Cognition stability", "↑ Memory function", "↓ Brain fog"] },
+      { name: "Stress Management & Cortisol Control", spec: "10–20 min/day breathwork, meditation, yoga; sustained calm (not quick relief)", why: "Chronic cortisol damages hippocampus (memory); prevents damage; impairs prefrontal cortex (executive function)", biomarkers: ["↓ Cortisol", "↑ MoCA", "↑ Memory", "↑ Processing speed", "↑ HRV"] },
+      { name: "Zone 2 Aerobic Exercise", spec: "150 min/week at 50–65% VO2 max; walking, cycling, swimming, elliptical", why: "Increases BDNF (brain-derived neurotrophic factor; neuroplasticity); improves cerebral blood flow; increases VO2 max", biomarkers: ["↑ VO2 max", "↑ MoCA", "↑ Processing speed", "↓ Cognitive decline", "↓ Cortisol"] }
+    ],
+    progressFunctional: ["Brain fog cleared", "Word-finding easier", "Can complete complex tasks", "Processing speed maintained", "Memory reliable"],
+    progressInformed: ["MoCA stable/↑", "Processing speed test stable/↑", "TSH 0.5–2.5", "Anti-TPO stable/↓", "B12/Folate/Mg/Vit D adequate", "hs-CRP stable/↓", "Cortisol slope normalized", "VO2 max stable/↑", "ApoB <80", "Fasting glucose stable/↓"]
+  },
+  {
+    id: 6,
+    name: "Sustained Focus Throughout the Day",
+    lived: "Mental focus that carries through. Can concentrate. No afternoon brain fog. No 'slump.' Attention sustained. Energy for mental work consistent.",
+    mechanisms: ["Protecting fat oxidation capacity (metabolic flexibility)", "Supporting insulin sensitivity", "Regulating visceral fat accumulation"],
+    baselines: ["Fasting glucose <100, Fasting insulin <10, HOMA-IR <2.0, HbA1c <5.7, Postprandial glucose <140", "Fatmax (% VO2 max), VO2 max", "Waist circumference, Android fat % (DEXA)", "Resting metabolic rate (RMR), RQ at rest <0.85"],
+    interventions: [
+      { name: "Resistance Training + Aerobic Training", spec: "2–3x/week resistance (squats, deadlifts, lunges, push-ups, rows; 6–12 reps) + ~150 min/week aerobic (Zone 2 + HIIT)", why: "Resistance activates fat-oxidation genes; builds mitochondrial density; aerobic trains metabolic flexibility", biomarkers: ["↓ HOMA-IR", "↓ Fasting glucose", "↑ VO2 max", "↑ Fatmax", "↓ Waist circ.", "↑ Sustained focus"] },
+      { name: "Zone 2 Cardio (Base-Building)", spec: "~150 min/week at 50–65% VO2 max; 30 min 5x/week", why: "Stimulus for mitochondrial biogenesis; trains fat-oxidation enzymes; stable fuel for sustained focus", biomarkers: ["↑ Fatmax", "↑ VO2 max", "↓ RHR", "↓ HOMA-IR", "↑ Sustained mental energy"] },
+      { name: "Protein + Macronutrient Balance", spec: "1.2–1.6 g/kg/day protein (≥30g/meal), carbs timed around activity, healthy fats 25–35%, complex carbs", why: "Build mitochondria + fat-oxidation enzymes; distributed protein → smaller glucose spikes; healthy fats support myelin", biomarkers: ["↓ HOMA-IR", "↓ Postprandial glucose", "↑ Lean mass", "↓ Android fat %", "↑ Sustained focus"] }
+    ],
+    progressFunctional: ["Focus stable throughout day", "No afternoon brain fog", "Energy for mental work consistent", "Can initiate/complete complex tasks", "Mood steady"],
+    progressInformed: ["HOMA-IR improving <2.0", "Fasting glucose <100", "HbA1c <5.7", "Waist circ. stable/↓", "Android fat % ↓", "Fatmax ↑", "VO2 max maintained/↑", "Lean mass maintained/↑", "Triglycerides stable/↓"]
+  },
+  {
+    id: 7,
+    name: "Sustained High-Impact Movement and Physical Endurance",
+    lived: "Can run, hike, jump, do sports without pain or fear. Exercise feels sustainable. Recovery is prompt. Can do activities that matter to you.",
+    mechanisms: ["Supporting impact-tolerant bone structure", "Preserving explosive muscle power and eccentric strength", "Maintaining proprioceptive and balance coordination", "Maintaining lipid profile integrity", "Preserving vascular elasticity", "Supporting endothelial function"],
+    baselines: ["DEXA T-score femoral, T-score lumbar", "Leg press power, Grip strength, VO2 max", "Single-leg stance time, Balance test", "BP at rest, BP at load, ApoB, LDL-p, HDL, Triglycerides, hs-CRP", "Ability to run/hike at baseline intensity, Recovery time, Landing mechanics"],
+    interventions: [
+      { name: "Impact & Plyometric Training", spec: "1–2x/week: jumping, bounding, directional changes, landing mechanics; 20–30 min; emphasis on control", why: "High-impact forces potent bone stimulus; trains neuromuscular coordination; maintains fast-twitch fiber; improves balance", biomarkers: ["↑ T-score femoral", "↑ Power", "↓ Fall risk", "↑ Landing mechanics", "↑ Balance"] },
+      { name: "Progressive Resistance Training", spec: "2–3x/week compound (squats, deadlifts, lunges, push-ups, rows); progressive load, 6–12 reps, 2–3 sets", why: "Mechanical loading → osteoblast activation (bone); stimulates muscle synthesis; maintains Type II fiber", biomarkers: ["↑ Leg press power", "↑ Grip strength", "↑ T-score", "↑ Lean mass", "↓ Bone loss rate"] },
+      { name: "Zone 2 Aerobic Training", spec: "150 min/week at 50–65% VO2 max; walking, cycling, swimming, elliptical", why: "Builds mitochondrial density, fat-oxidation (endurance fuel); improves aerobic base; reduces visceral fat", biomarkers: ["↑ VO2 max", "↓ BP", "↓ ApoB", "↑ HDL", "↓ Triglycerides", "↑ Endurance"] }
+    ],
+    progressFunctional: ["Can run/hike/jump/sports at baseline intensity", "High-impact activities sustainable", "Recovery prompt (minimal soreness)", "Balance solid, no fall fear", "Lands from jumps with control"],
+    progressInformed: ["T-score femoral stable/↑", "Leg press power stable/↑", "Grip strength stable/↑", "VO2 max no decline >3%/yr", "Balance/proprioception stable/↑", "No ↑ falls", "Landing mechanics controlled", "ApoB <80, LDL-p stable/↓", "hs-CRP stable/↓"]
+  },
+  {
+    id: 8,
+    name: "Maintain Functional Muscle Strength for Daily Life",
+    lived: "Everyday strength works. Can carry groceries, climb stairs, do household chores without struggle. Feels capable, not fragile. Mirror reflects strength.",
+    mechanisms: ["Regulation of osteoclast/osteoblast imbalance", "Supporting bone remodeling balance", "Preserving neuromuscular efficiency", "Maintaining Type II fiber size"],
+    baselines: ["DEXA lean mass % (target: maintain), ALMI, Muscle quality", "DEXA T-score lumbar, T-score femoral, Annual bone loss rate (target <1.5%/yr)", "Grip strength, Leg press, Sit-to-stand, Stair climbing speed", "Stair climb time, Chair stand reps (30-sec), Functional movement"],
+    interventions: [
+      { name: "Progressive Resistance Training", spec: "2–3x/week compound (squats, deadlifts, lunges, push-ups, rows, pull-ups); progressive load, 6–12 reps, 2–3 sets", why: "Mechanical loading → osteoblasts (bone formation); activates mTOR (muscle synthesis); maintains Type II fiber", biomarkers: ["↑ Lean mass %", "↑ Grip strength", "↑ T-score", "↓ Bone loss", "↑ ALMI", "↑ Daily function"] },
+      { name: "Protein + Caloric Balance", spec: "1.2–1.6 g/kg/day protein (≥30g/meal), distributed, adequate calories; animal + plant proteins", why: "Raw material for muscle protein synthesis; distributed intake maximizes synthesis per meal", biomarkers: ["↑ Lean mass %", "↑ Grip strength", "↓ Muscle loss", "↑ Daily strength"] },
+      { name: "Functional Movement & Daily Activity", spec: "Daily movement: stairs, squatting, bending, carrying; balance work (standing on one leg, lunges) 2–3x/week; 15–20 min/day", why: "Maintains neuromuscular efficiency for daily tasks; prevents deconditioning; functional movements relevant to life", biomarkers: ["↑ Sit-to-stand reps", "↑ Stair climb speed", "↑ Balance test", "↑ Daily strength"] }
+    ],
+    progressFunctional: ["Daily activities unchanged (stairs, chair, lifting, carrying)", "No new aches/pains with everyday movement", "Household chores manageable without exhaustion", "Clothes fit same", "Body composition maintained", "Feels strong/capable"],
+    progressInformed: ["Lean mass % stable/↑", "Grip strength stable/↑", "T-score stable/↑", "ALMI stable/↑", "Bone loss <1.5%/yr", "Sit-to-stand stable/↑", "Stair climb speed stable/↑", "No ↑ falls or functional decline"]
+  },
+  {
+    id: 9,
+    name: "Preserve Sexual Vitality and Intimate Confidence",
+    lived: "Sexual function preserved. Desire and arousal maintained. Sex is comfortable, not painful. Feels desirable and confident. Intimacy is connection.",
+    mechanisms: ["Maintaining vulvovaginal tissue health and lubrication", "Supporting libido and desire (neuro + hormonal)", "Preserving sexual function and pleasure (vascular + neuro)", "Maintaining pelvic floor integrity"],
+    baselines: ["Estradiol (cycle-aware), Testosterone, SHBG", "FSFI or simplified: Desire, Arousal, Orgasm, Pain, Satisfaction", "Vaginal pH <4.5, Atrophy score, Dryness/comfort", "hs-CRP, VO2 max", "Pelvic floor strength, Dysfunction symptoms", "Partner satisfaction, Comfort discussing, Performance anxiety"],
+    interventions: [
+      { name: "Vascular Health Support via Zone 2 Aerobic", spec: "150 min/week Zone 2 at 50–65% VO2 max; walking, cycling, swimming, elliptical", why: "Improves endothelial function (nitric oxide essential for arousal); improves genital blood flow; enhances arousal/orgasm", biomarkers: ["↑ VO2 max", "↓ hs-CRP", "↑ Endothelial function (inferred)", "↑ Sexual arousal/function"] },
+      { name: "Stress Management & HPA Stabilization", spec: "10–20 min/day breathwork, meditation, yoga; calm & presence (not goal-oriented)", why: "Anxiety/stress suppresses arousal; calm nervous system enhances sexual response; parasympathetic activation necessary", biomarkers: ["↓ Cortisol", "↑ Parasympathetic tone", "↑ Sexual desire", "↓ Performance anxiety"] },
+      { name: "Sleep Quality & Hormonal Regulation", spec: "7–9 hrs consistent sleep, ±30 min timing, morning light, cool/dark bedroom", why: "Hormone synthesis (testosterone, dopamine) in sleep; poor sleep = low desire; circadian stability supports hormone balance", biomarkers: ["↑ Testosterone", "↑ Sleep quality", "↑ Sexual desire", "↑ Estradiol stability"] }
+    ],
+    progressFunctional: ["Sexual desire/interest maintained/returned", "Arousal maintained (physical response, adequate lubrication)", "Sex comfortable (no pain, no dryness-related discomfort)", "Orgasm maintained (can achieve, quality stable/↑)", "Feels desirable/confident in intimacy", "Intimacy is connection & pleasure"],
+    progressInformed: ["Estradiol appropriate for transition stage (will fluctuate)", "Testosterone stable/↑", "SHBG stable", "hs-CRP stable/↓", "VO2 max stable/↑", "FSFI stable/↑ (if measured)", "Vaginal pH stable/healthy <4.5", "Pelvic floor strength stable/↑", "Sexual satisfaction stable/↑"]
+  }
+];
+
+function renderCascade() {
+  const grid = document.getElementById('cascadeGrid');
+  
+  capacities.forEach(cap => {
+    const col = document.createElement('div');
+    col.className = 'capacity-column';
+    
+    let html = `
+      <div class="cap-header">
+        <div class="cap-number">Capacity ${cap.id}</div>
+        <div class="cap-title">${cap.name}</div>
+        <div class="cap-lived">${cap.lived}</div>
+      </div>
+
+      <div class="section-label">Mechanisms</div>
+      ${cap.mechanisms.map(m => `<div class="item-box">${m}</div>`).join('')}
+
+      <div class="section-label">Baselines</div>
+      ${cap.baselines.map(b => `<div class="item-box">${b}</div>`).join('')}
+
+      <div class="section-label">Interventions</div>
+      ${cap.interventions.map(int => `
+        <div class="intervention-box">
+          <div class="int-name">${int.name}</div>
+          <div class="int-spec"><strong>Spec:</strong> ${int.spec}</div>
+          <div class="int-why"><strong>Why:</strong> ${int.why}</div>
+          <div class="int-biomarkers">
+            ${int.biomarkers.map(b => `<span class="biomarker-tag">${b}</span>`).join('')}
+          </div>
+        </div>
+      `).join('')}
+
+      <div class="progress-section">
+        <div class="progress-label">Functional (Felt)</div>
+        ${cap.progressFunctional.map(f => `<div class="progress-item">${f}</div>`).join('')}
+        
+        <div class="progress-label" style="margin-top: 6px;">Informed (Biomarker)</div>
+        ${cap.progressInformed.map(i => `<div class="progress-item">${i}</div>`).join('')}
+      </div>
+    `;
+    
+    col.innerHTML = html;
+    grid.appendChild(col);
+  });
+}
+
+window.addEventListener('load', renderCascade);
+</script>
+
+</body>
+</html>
